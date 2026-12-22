@@ -23,4 +23,10 @@ export const boredomCures = [
     description: "A game to make your own lightsaber",
     icon: "|",
   },
+  {
+    url: "https://catplay.games/#your-cat",
+    name: "Catplay - Pet Your Own Cat",
+    description: "Stroke your cat's photo, mark a favorite spot, and scratch it to send hearts floating up.",
+    icon: "🐱",
+  },
 ];
